@@ -6,6 +6,13 @@ The report explores global wealth distribution across demographics, industries, 
 
 ---
 
+## 🖼 Dashboard Preview
+![Forbes 2022 Billionaires Power BI Dashboard](Forbes_Billionaires_Dashboard.png)
+
+> Interactive Power BI dashboard styled in a custom **Luxury Gold & Obsidian Charcoal** executive theme.
+
+---
+
 ## 📈 Executive KPIs Summary
 | Metric | Value |
 | :--- | :---: |
@@ -51,6 +58,7 @@ The Power BI report (including all embedded background templates, KPI icons, nav
 - 📊 **[billionaires 1.pbix](billionaires%201.pbix)** — Interactive Power BI Desktop report (`Demographic`, `Industry`, `Summary`, and `Map` views)
 - 📄 **[forbes_2022_billionaires.csv](forbes_2022_billionaires.csv)** — Forbes 2022 Billionaires raw dataset (`2,668` records)
 - 🎨 **[forbes_executive_theme.json](forbes_executive_theme.json)** — Custom Power BI JSON theme file (can be imported directly via `View → Themes → Browse for themes`)
+- 🖼 **[Forbes_Billionaires_Dashboard.png](Forbes_Billionaires_Dashboard.png)** — Dashboard preview image
 
 ---
 
