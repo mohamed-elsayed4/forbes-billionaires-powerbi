@@ -1,0 +1,26 @@
+﻿{
+    "foreground":  "#1C1917",
+    "minimum":  "#FEF3C7",
+    "maximum":  "#B8860B",
+    "dataColors":  [
+                       "#B8860B",
+                       "#1F2937",
+                       "#D4AF37",
+                       "#4B5563",
+                       "#E5C158",
+                       "#374151",
+                       "#9A7009",
+                       "#6B7280",
+                       "#C59B27",
+                       "#111827",
+                       "#F3E5AB",
+                       "#9CA3AF"
+                   ],
+    "background":  "#FFFFFF",
+    "good":  "#B8860B",
+    "name":  "Forbes Luxury Gold \u0026 Charcoal",
+    "neutral":  "#6B7280",
+    "tableAccent":  "#B8860B",
+    "bad":  "#991B1B",
+    "center":  "#D4AF37"
+}
